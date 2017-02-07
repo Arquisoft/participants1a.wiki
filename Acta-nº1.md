@@ -1,0 +1,3 @@
+- Base de datos: A acordar con el otro equipo. 
+- División en partes del proyecto entre los miembros del equipo. 
+- Puesta en común de la búsqueda sobre SpringBoot.
